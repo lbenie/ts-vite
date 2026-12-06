@@ -193,25 +193,25 @@ importers:
         version: 12.3.1(rollup@4.69.1)(tslib@2.9.1)(typescript@6.0.3)
       '@semantic-release/changelog':
         specifier: 7.0.0
-        version: 7.0.0(semantic-release@25.0.9(supports-color@10.2.2)(typescript@6.0.3))
+        version: 7.0.0(semantic-release@25.0.9(supports-color@11.0.0)(typescript@6.0.3))
       '@semantic-release/commit-analyzer':
         specifier: 13.0.1
-        version: 13.0.1(semantic-release@25.0.9(supports-color@10.2.2)(typescript@6.0.3))(supports-color@10.2.2)
+        version: 13.0.1(semantic-release@25.0.9(supports-color@11.0.0)(typescript@6.0.3))(supports-color@11.0.0)
       '@semantic-release/git':
         specifier: 11.0.1
-        version: 11.0.1(semantic-release@25.0.9(supports-color@10.2.2)(typescript@6.0.3))(supports-color@10.2.2)
+        version: 11.0.1(semantic-release@25.0.9(supports-color@11.0.0)(typescript@6.0.3))(supports-color@11.0.0)
       '@semantic-release/github':
         specifier: 12.0.11
-        version: 12.0.11(semantic-release@25.0.9(supports-color@10.2.2)(typescript@6.0.3))(supports-color@10.2.2)
+        version: 12.0.11(semantic-release@25.0.9(supports-color@11.0.0)(typescript@6.0.3))(supports-color@11.0.0)
       '@semantic-release/npm':
         specifier: 13.2.0
-        version: 13.2.0(semantic-release@25.0.9(supports-color@10.2.2)(typescript@6.0.3))
+        version: 13.2.0(semantic-release@25.0.9(supports-color@11.0.0)(typescript@6.0.3))
       '@semantic-release/release-notes-generator':
         specifier: 14.1.1
-        version: 14.1.1(semantic-release@25.0.9(supports-color@10.2.2)(typescript@6.0.3))(supports-color@10.2.2)
+        version: 14.1.1(semantic-release@25.0.9(supports-color@11.0.0)(typescript@6.0.3))(supports-color@11.0.0)
       '@types/semantic-release':
         specifier: 21.1.0
-        version: 21.1.0(supports-color@10.2.2)(typescript@6.0.3)
+        version: 21.1.0(supports-color@11.0.0)(typescript@6.0.3)
       '@vitest/coverage-v8':
         specifier: ^5.0.0
         version: 5.1.2(vitest@5.1.2)
@@ -219,8 +219,8 @@ importers:
         specifier: 6.26.1
         version: 6.26.1
       concurrently:
-        specifier: 10.0.7
-        version: 10.0.7
+        specifier: 10.1.0
+        version: 10.1.0
       conventional-changelog-conventionalcommits:
         specifier: 10.4.1
         version: 10.4.1
@@ -229,7 +229,7 @@ importers:
         version: 30.1.3
       msw:
         specifier: 3.0.9
-        version: 3.0.9(@types/node@25.2.1)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.1(@types/node@25.2.1))
+        version: 3.0.9(@types/node@25.2.1)(supports-color@11.0.0)(typescript@6.0.3)(vite@8.4.1(@types/node@25.2.1))
       rollup:
         specifier: 4.69.1
         version: 4.69.1
@@ -238,7 +238,7 @@ importers:
         version: 2.2.4(rollup@4.69.1)
       semantic-release:
         specifier: 25.0.9
-        version: 25.0.9(supports-color@10.2.2)(typescript@6.0.3)
+        version: 25.0.9(supports-color@11.0.0)(typescript@6.0.3)
       tslib:
         specifier: 2.9.1
         version: 2.9.1
@@ -256,7 +256,7 @@ importers:
         version: 8.4.1(@types/node@25.2.1)
       vitest:
         specifier: 5.1.2
-        version: 5.1.2(@types/node@25.2.1)(@vitest/coverage-v8@5.1.2)(jsdom@30.1.3)(msw@3.0.9(@types/node@25.2.1)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.1(@types/node@25.2.1)))(vite@8.4.1(@types/node@25.2.1))
+        version: 5.1.2(@types/node@25.2.1)(@vitest/coverage-v8@5.1.2)(jsdom@30.1.3)(msw@3.0.9(@types/node@25.2.1)(supports-color@11.0.0)(typescript@6.0.3)(vite@8.4.1(@types/node@25.2.1)))(vite@8.4.1(@types/node@25.2.1))
 
 packages:
 
@@ -1064,6 +1064,10 @@ packages:
     resolution: {integrity: sha512-7NzBL0rN6fMUW+f7A6Io4h40qQlG+xGmtMxfbnH/K7TAtt8JQWVQK+6g0UXKMeVJoyV5EkkNsErQ8pVD3bLHbA==}
     engines: {node: ^12.17.0 || ^14.13 || >=16.0.0}
 
+  chalk@6.0.1:
+    resolution: {integrity: sha512-/Ce6KNm3vIbWdMlNna6RVIZ/ICQxnJxCicet5LBKK9ZffBkqzDw0xh9EiKSljdRtiIQ1S1z4YgcscUUGzNCWrA==}
+    engines: {node: '>=22'}
+
   char-regex@1.0.2:
     resolution: {integrity: sha512-kWWXztvZ5SBQV+eRgKFeh8q5sLuZY2+8WUIzlxWVTg+oGwY14qylx1KbKzHd8P6ZYkAg0xyIDU9JMHhyJMZ1jw==}
     engines: {node: '>=10'}
@@ -1122,8 +1126,8 @@ packages:
   compare-func@2.0.0:
     resolution: {integrity: sha512-zHig5N+tPWARooBnb0Zx1MFcdfpyJrfTJ3Y5L+IFvUm8rM74hHz66z0gw0x4tijh5CorKkKUCnW82R2vmpeCRA==}
 
-  concurrently@10.0.7:
-    resolution: {integrity: sha512-zMCeLhawVIj3SLbpg0/BWCdJl1wcBSpcHKbNrhaM01P3xAlEWcH30Lea2q+F4uGZ7YM0scDK0dgpWyn1uCJj6w==}
+  concurrently@10.1.0:
+    resolution: {integrity: sha512-Zg+cmqvXKtvYnrticZHTusSBbkerXjBJUjvta/ujFIskBX3luCQrKIX/yTuFC42XS/6x6Voe/NeAjwsfrdFz0g==}
     engines: {node: '>=22'}
     hasBin: true
 
@@ -2350,9 +2354,9 @@ packages:
     resolution: {integrity: sha512-WHkws2ZflZe41zj6AolvvmaTrWds/VuyeYr9iPVv/oQeaIoVxMKaushfFWpOGDT+GuBrM/sVqF8KUCYQlSSTdQ==}
     engines: {node: '>=18'}
 
-  supports-color@10.2.2:
-    resolution: {integrity: sha512-SS+jx45GF1QjgEXQx4NJZV9ImqmO2NPz5FNsIHrsDjh2YsHnawpan7SNQ1o8NuhrbHZy9AZhIoCUiCeaW/C80g==}
-    engines: {node: '>=18'}
+  supports-color@11.0.0:
+    resolution: {integrity: sha512-/zyImLdxhdygBIaVX0xTlQhKaCDLCrm665aqHk8xqK/Pa6k61fL6gwQGQq1k31yNyz6x55PppQgF2DMyPQa5xw==}
+    engines: {node: '>=22'}
 
   supports-color@5.5.0:
     resolution: {integrity: sha512-QjVjwdXIt408MIiAqCX4oUKsgU2EqAGzs2Ppkm4aQYbjm+ZEWEcW4SfFNTr4uMNZma0ey4f5lgLrkB0aX0QMow==}
@@ -3000,11 +3004,11 @@ snapshots:
 
   '@msw/url@0.1.3': {}
 
-  '@mswjs/interceptors@0.45.15(supports-color@10.2.2)':
+  '@mswjs/interceptors@0.45.15(supports-color@11.0.0)':
     dependencies:
       '@open-draft/until': 3.0.1
       '@types/debug': 4.1.13
-      debug: 4.4.3(supports-color@10.2.2)
+      debug: 4.4.3(supports-color@11.0.0)
       is-node-process: 1.2.0
       outvariant: 1.4.3
       rettime: 0.11.13
@@ -3241,44 +3245,44 @@ snapshots:
 
   '@sec-ant/readable-stream@0.4.1': {}
 
-  '@semantic-release/changelog@7.0.0(semantic-release@25.0.9(supports-color@10.2.2)(typescript@6.0.3))':
+  '@semantic-release/changelog@7.0.0(semantic-release@25.0.9(supports-color@11.0.0)(typescript@6.0.3))':
     dependencies:
       '@semantic-release/error': 4.0.0
       aggregate-error: 5.0.0
       lodash-es: 4.17.23
-      semantic-release: 25.0.9(supports-color@10.2.2)(typescript@6.0.3)
+      semantic-release: 25.0.9(supports-color@11.0.0)(typescript@6.0.3)
 
-  '@semantic-release/commit-analyzer@13.0.1(semantic-release@25.0.9(supports-color@10.2.2)(typescript@6.0.3))(supports-color@10.2.2)':
+  '@semantic-release/commit-analyzer@13.0.1(semantic-release@25.0.9(supports-color@11.0.0)(typescript@6.0.3))(supports-color@11.0.0)':
     dependencies:
       conventional-changelog-angular: 8.1.0
       conventional-changelog-writer: 8.2.0
       conventional-commits-filter: 5.0.0
       conventional-commits-parser: 6.2.1
-      debug: 4.4.3(supports-color@10.2.2)
-      import-from-esm: 2.0.0(supports-color@10.2.2)
+      debug: 4.4.3(supports-color@11.0.0)
+      import-from-esm: 2.0.0(supports-color@11.0.0)
       lodash-es: 4.17.23
       micromatch: 4.0.8
-      semantic-release: 25.0.9(supports-color@10.2.2)(typescript@6.0.3)
+      semantic-release: 25.0.9(supports-color@11.0.0)(typescript@6.0.3)
     transitivePeerDependencies:
       - supports-color
 
   '@semantic-release/error@4.0.0': {}
 
-  '@semantic-release/git@11.0.1(semantic-release@25.0.9(supports-color@10.2.2)(typescript@6.0.3))(supports-color@10.2.2)':
+  '@semantic-release/git@11.0.1(semantic-release@25.0.9(supports-color@11.0.0)(typescript@6.0.3))(supports-color@11.0.0)':
     dependencies:
       '@semantic-release/error': 4.0.0
       aggregate-error: 5.0.0
-      debug: 4.4.3(supports-color@10.2.2)
+      debug: 4.4.3(supports-color@11.0.0)
       dir-glob: 3.0.1
       execa: 10.0.1
       lodash-es: 4.17.23
       micromatch: 4.0.8
       p-reduce: 3.0.0
-      semantic-release: 25.0.9(supports-color@10.2.2)(typescript@6.0.3)
+      semantic-release: 25.0.9(supports-color@11.0.0)(typescript@6.0.3)
     transitivePeerDependencies:
       - supports-color
 
-  '@semantic-release/github@12.0.11(semantic-release@25.0.9(supports-color@10.2.2)(typescript@6.0.3))(supports-color@10.2.2)':
+  '@semantic-release/github@12.0.11(semantic-release@25.0.9(supports-color@11.0.0)(typescript@6.0.3))(supports-color@11.0.0)':
     dependencies:
       '@octokit/core': 7.0.6
       '@octokit/plugin-paginate-rest': 15.0.0(@octokit/core@7.0.6)
@@ -3286,22 +3290,22 @@ snapshots:
       '@octokit/plugin-throttling': 11.0.3(@octokit/core@7.0.6)
       '@semantic-release/error': 4.0.0
       aggregate-error: 5.0.0
-      debug: 4.4.3(supports-color@10.2.2)
+      debug: 4.4.3(supports-color@11.0.0)
       dir-glob: 3.0.1
-      http-proxy-agent: 9.0.0(supports-color@10.2.2)
-      https-proxy-agent: 9.0.0(supports-color@10.2.2)
+      http-proxy-agent: 9.0.0(supports-color@11.0.0)
+      https-proxy-agent: 9.0.0(supports-color@11.0.0)
       issue-parser: 7.0.1
       lodash-es: 4.17.23
       mime: 4.1.0
       p-filter: 4.1.0
-      semantic-release: 25.0.9(supports-color@10.2.2)(typescript@6.0.3)
+      semantic-release: 25.0.9(supports-color@11.0.0)(typescript@6.0.3)
       tinyglobby: 0.2.17
       undici: 7.20.0
       url-join: 5.0.0
     transitivePeerDependencies:
       - supports-color
 
-  '@semantic-release/npm@13.2.0(semantic-release@25.0.9(supports-color@10.2.2)(typescript@6.0.3))':
+  '@semantic-release/npm@13.2.0(semantic-release@25.0.9(supports-color@11.0.0)(typescript@6.0.3))':
     dependencies:
       '@actions/core': 3.0.0
       '@semantic-release/error': 4.0.0
@@ -3316,21 +3320,21 @@ snapshots:
       rc: 1.2.8
       read-pkg: 10.0.0
       registry-auth-token: 5.1.1
-      semantic-release: 25.0.9(supports-color@10.2.2)(typescript@6.0.3)
+      semantic-release: 25.0.9(supports-color@11.0.0)(typescript@6.0.3)
       semver: 7.8.5
       tempy: 3.2.0
 
-  '@semantic-release/release-notes-generator@14.1.1(semantic-release@25.0.9(supports-color@10.2.2)(typescript@6.0.3))(supports-color@10.2.2)':
+  '@semantic-release/release-notes-generator@14.1.1(semantic-release@25.0.9(supports-color@11.0.0)(typescript@6.0.3))(supports-color@11.0.0)':
     dependencies:
       conventional-changelog-angular: 8.1.0
       conventional-changelog-writer: 8.2.0
       conventional-commits-filter: 5.0.0
       conventional-commits-parser: 6.2.1
-      debug: 4.4.3(supports-color@10.2.2)
-      import-from-esm: 2.0.0(supports-color@10.2.2)
+      debug: 4.4.3(supports-color@11.0.0)
+      import-from-esm: 2.0.0(supports-color@11.0.0)
       lodash-es: 4.17.23
       read-package-up: 11.0.0
-      semantic-release: 25.0.9(supports-color@10.2.2)(typescript@6.0.3)
+      semantic-release: 25.0.9(supports-color@11.0.0)(typescript@6.0.3)
     transitivePeerDependencies:
       - supports-color
 
@@ -3363,9 +3367,9 @@ snapshots:
 
   '@types/normalize-package-data@2.4.4': {}
 
-  '@types/semantic-release@21.1.0(supports-color@10.2.2)(typescript@6.0.3)':
+  '@types/semantic-release@21.1.0(supports-color@11.0.0)(typescript@6.0.3)':
     dependencies:
-      semantic-release: 25.0.9(supports-color@10.2.2)(typescript@6.0.3)
+      semantic-release: 25.0.9(supports-color@11.0.0)(typescript@6.0.3)
     transitivePeerDependencies:
       - supports-color
       - typescript
@@ -3384,7 +3388,7 @@ snapshots:
       obug: 3.0.0
       std-env: 4.3.0
       tinyrainbow: 3.2.0
-      vitest: 5.1.2(@types/node@25.2.1)(@vitest/coverage-v8@5.1.2)(jsdom@30.1.3)(msw@3.0.9(@types/node@25.2.1)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.1(@types/node@25.2.1)))(vite@8.4.1(@types/node@25.2.1))
+      vitest: 5.1.2(@types/node@25.2.1)(@vitest/coverage-v8@5.1.2)(jsdom@30.1.3)(msw@3.0.9(@types/node@25.2.1)(supports-color@11.0.0)(typescript@6.0.3)(vite@8.4.1(@types/node@25.2.1)))(vite@8.4.1(@types/node@25.2.1))
 
   '@vitest/istanbul-lib-coverage@2.1.1': {}
 
@@ -3392,14 +3396,14 @@ snapshots:
     dependencies:
       '@vitest/istanbul-lib-coverage': 2.1.1
 
-  '@vitest/mocker@5.1.2(msw@3.0.9(@types/node@25.2.1)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.1(@types/node@25.2.1)))(vite@8.4.1(@types/node@25.2.1))':
+  '@vitest/mocker@5.1.2(msw@3.0.9(@types/node@25.2.1)(supports-color@11.0.0)(typescript@6.0.3)(vite@8.4.1(@types/node@25.2.1)))(vite@8.4.1(@types/node@25.2.1))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.1.2
       estree-walker: 3.0.3
       magic-string: 1.4.5
     optionalDependencies:
-      msw: 3.0.9(@types/node@25.2.1)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.1(@types/node@25.2.1))
+      msw: 3.0.9(@types/node@25.2.1)(supports-color@11.0.0)(typescript@6.0.3)(vite@8.4.1(@types/node@25.2.1))
       vite: 8.4.1(@types/node@25.2.1)
 
   '@vitest/spy@5.1.2': {}
@@ -3503,6 +3507,8 @@ snapshots:
 
   chalk@5.6.2: {}
 
+  chalk@6.0.1: {}
+
   char-regex@1.0.2: {}
 
   chardet@0.7.0: {}
@@ -3569,14 +3575,14 @@ snapshots:
       array-ify: 1.0.0
       dot-prop: 5.3.0
 
-  concurrently@10.0.7:
+  concurrently@10.1.0:
     dependencies:
-      chalk: 5.6.2
+      chalk: 6.0.1
       rxjs: 7.8.2
       shell-quote: 1.12.0
-      supports-color: 10.2.2
+      supports-color: 11.0.0
       tree-kill: 1.2.2
-      yargs: 18.0.0
+      yargs: 18.2.0
 
   confbox@0.1.8: {}
 
@@ -3647,11 +3653,11 @@ snapshots:
     transitivePeerDependencies:
       - '@noble/hashes'
 
-  debug@4.4.3(supports-color@10.2.2):
+  debug@4.4.3(supports-color@11.0.0):
     dependencies:
       ms: 2.1.3
     optionalDependencies:
-      supports-color: 10.2.2
+      supports-color: 11.0.0
 
   decamelize@1.2.0: {}
 
@@ -3891,17 +3897,17 @@ snapshots:
     transitivePeerDependencies:
       - '@noble/hashes'
 
-  http-proxy-agent@9.0.0(supports-color@10.2.2):
+  http-proxy-agent@9.0.0(supports-color@11.0.0):
     dependencies:
       agent-base: 9.0.0
-      debug: 4.4.3(supports-color@10.2.2)
+      debug: 4.4.3(supports-color@11.0.0)
     transitivePeerDependencies:
       - supports-color
 
-  https-proxy-agent@9.0.0(supports-color@10.2.2):
+  https-proxy-agent@9.0.0(supports-color@11.0.0):
     dependencies:
       agent-base: 9.0.0
-      debug: 4.4.3(supports-color@10.2.2)
+      debug: 4.4.3(supports-color@11.0.0)
     transitivePeerDependencies:
       - supports-color
 
@@ -3918,9 +3924,9 @@ snapshots:
       parent-module: 1.0.1
       resolve-from: 4.0.0
 
-  import-from-esm@2.0.0(supports-color@10.2.2):
+  import-from-esm@2.0.0(supports-color@11.0.0):
     dependencies:
-      debug: 4.4.3(supports-color@10.2.2)
+      debug: 4.4.3(supports-color@11.0.0)
       import-meta-resolve: 4.2.0
     transitivePeerDependencies:
       - supports-color
@@ -4199,11 +4205,11 @@ snapshots:
 
   ms@2.1.3: {}
 
-  msw@3.0.9(@types/node@25.2.1)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.1(@types/node@25.2.1)):
+  msw@3.0.9(@types/node@25.2.1)(supports-color@11.0.0)(typescript@6.0.3)(vite@8.4.1(@types/node@25.2.1)):
     dependencies:
       '@inquirer/confirm': 6.4.1(@types/node@25.2.1)
       '@msw/url': 0.1.3
-      '@mswjs/interceptors': 0.45.15(supports-color@10.2.2)
+      '@mswjs/interceptors': 0.45.15(supports-color@11.0.0)
       cookie: 2.0.2
       headers-polyfill: 5.0.1
       is-node-process: 1.2.0
@@ -4587,16 +4593,16 @@ snapshots:
 
   scule@1.3.0: {}
 
-  semantic-release@25.0.9(supports-color@10.2.2)(typescript@6.0.3):
+  semantic-release@25.0.9(supports-color@11.0.0)(typescript@6.0.3):
     dependencies:
-      '@semantic-release/commit-analyzer': 13.0.1(semantic-release@25.0.9(supports-color@10.2.2)(typescript@6.0.3))(supports-color@10.2.2)
+      '@semantic-release/commit-analyzer': 13.0.1(semantic-release@25.0.9(supports-color@11.0.0)(typescript@6.0.3))(supports-color@11.0.0)
       '@semantic-release/error': 4.0.0
-      '@semantic-release/github': 12.0.11(semantic-release@25.0.9(supports-color@10.2.2)(typescript@6.0.3))(supports-color@10.2.2)
-      '@semantic-release/npm': 13.2.0(semantic-release@25.0.9(supports-color@10.2.2)(typescript@6.0.3))
-      '@semantic-release/release-notes-generator': 14.1.1(semantic-release@25.0.9(supports-color@10.2.2)(typescript@6.0.3))(supports-color@10.2.2)
+      '@semantic-release/github': 12.0.11(semantic-release@25.0.9(supports-color@11.0.0)(typescript@6.0.3))(supports-color@11.0.0)
+      '@semantic-release/npm': 13.2.0(semantic-release@25.0.9(supports-color@11.0.0)(typescript@6.0.3))
+      '@semantic-release/release-notes-generator': 14.1.1(semantic-release@25.0.9(supports-color@11.0.0)(typescript@6.0.3))(supports-color@11.0.0)
       aggregate-error: 5.0.0
       cosmiconfig: 9.0.0(typescript@6.0.3)
-      debug: 4.4.3(supports-color@10.2.2)
+      debug: 4.4.3(supports-color@11.0.0)
       env-ci: 11.2.0
       execa: 9.6.1
       figures: 6.1.0
@@ -4605,7 +4611,7 @@ snapshots:
       git-log-parser: 1.2.1
       hook-std: 4.0.0
       hosted-git-info: 9.0.2
-      import-from-esm: 2.0.0(supports-color@10.2.2)
+      import-from-esm: 2.0.0(supports-color@11.0.0)
       lodash-es: 4.17.23
       marked: 15.0.12
       marked-terminal: 7.3.0(marked@15.0.12)
@@ -4733,7 +4739,7 @@ snapshots:
       make-asynchronous: 1.0.1
       time-span: 5.1.0
 
-  supports-color@10.2.2: {}
+  supports-color@11.0.0: {}
 
   supports-color@5.5.0:
     dependencies:
@@ -4965,10 +4971,10 @@ snapshots:
       fsevents: 2.3.3
       napi-windows-process-start-time: 0.1.0
 
-  vitest@5.1.2(@types/node@25.2.1)(@vitest/coverage-v8@5.1.2)(jsdom@30.1.3)(msw@3.0.9(@types/node@25.2.1)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.1(@types/node@25.2.1)))(vite@8.4.1(@types/node@25.2.1)):
+  vitest@5.1.2(@types/node@25.2.1)(@vitest/coverage-v8@5.1.2)(jsdom@30.1.3)(msw@3.0.9(@types/node@25.2.1)(supports-color@11.0.0)(typescript@6.0.3)(vite@8.4.1(@types/node@25.2.1)))(vite@8.4.1(@types/node@25.2.1)):
     dependencies:
       '@types/chai': 5.2.3
-      '@vitest/mocker': 5.1.2(msw@3.0.9(@types/node@25.2.1)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.1(@types/node@25.2.1)))(vite@8.4.1(@types/node@25.2.1))
+      '@vitest/mocker': 5.1.2(msw@3.0.9(@types/node@25.2.1)(supports-color@11.0.0)(typescript@6.0.3)(vite@8.4.1(@types/node@25.2.1)))(vite@8.4.1(@types/node@25.2.1))
       chai: 6.3.0
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
